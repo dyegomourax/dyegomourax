@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Dyego Moura 👋
 
-<!--
-**dyegomourax/dyegomourax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder at [Satuno](https://satuno.xyz)** — building AI agents, automation and products for the future of work.
 
-Here are some ideas to get you started:
+Satuno helps people find **remote AI training jobs** and **free courses** in English, Portuguese and Spanish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+
+- **[Satuno](https://satuno.xyz)** — 1,100+ remote AI training roles from 17 platforms, updated every 4 hours, plus free courses in EN · PT · ES.
+- **ONZEX** — a personal operating system for goals, finances, health and daily execution.
+- **Garimpo** — affiliate deals discovery and curation.
+
+## 🛠️ Stack
+
+JavaScript · TypeScript · Python · Next.js · Cloudflare · AI agents & automation
+
+## 📫 Connect
+
+- 🌐 [satuno.xyz](https://satuno.xyz)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dyegomoura)
+- 𝕏 [@satunotech](https://x.com/satunotech)
